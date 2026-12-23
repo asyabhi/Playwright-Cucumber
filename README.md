@@ -46,21 +46,21 @@ npm test
 ### Re-run only failed scenarios
 
 ```bash
-npm run test:rerun
+npm run test:failed
 ```
 
 ## Project Structure
 
 ```
 ├── src/
-│   ├── features/        # Gherkin .feature files
-│   ├── steps/           # Step definitions (Playwright)
-│   └── support/         # Hooks, world, fixtures
+│   ├── test/
+│   │   ├── features/    # Gherkin .feature files
+│   │   └── steps/       # Step definitions (Playwright)
+│   ├── hooks/           # Browser setup, teardown and the shared page
+│   └── helper/          # HTML report generator
 ├── cucumber.json        # Cucumber configuration
 └── playwright.config.ts # Browser configuration
 ```
-
-*(Adjust the `src/` breakdown to match your actual folders.)*
 
 ## Author
 
